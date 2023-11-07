@@ -26,7 +26,7 @@
     - But, if ~ else if 문 등에서 여러 줄이 사용된 경우, 해당 if ~ else if 문에서 중괄호 사용
 6. promise 금지
     - 대신 async/await 사용
-7. 매개변수 제한
+7. 파라미터 갯수 제한
     - 최대 3개까지
     - eslint 적용
 8. 데이터베이스
