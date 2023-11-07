@@ -5,6 +5,7 @@
 ### ✏️Conventions
 - [🤝Git](https://github.com/boostcampwm2023/and07-MindSync/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📱AOS](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [⌨️Kotlin](https://github.com/boostcampwm2023/and07-MindSync/wiki/Kotlin-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [💻BE](https://github.com/boostcampwm2023/and07-MindSync/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ---
 ### 데일리 스크럼
