@@ -2,8 +2,8 @@
 - [👨‍👨‍👧‍👦팀원소개](https://github.com/boostcampwm2023/and07-PraiseLee/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [⛳팀그라운드룰](https://github.com/boostcampwm2023/and07-PraiseLee/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🤝Git 컨벤션](https://github.com/boostcampwm2023/and07-MindSync/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [AOS 컨벤션](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [BE 컨벤션](https://github.com/boostcampwm2023/and07-MindSync/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📱AOS 컨벤션](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [💻BE 컨벤션](https://github.com/boostcampwm2023/and07-MindSync/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 데일리 스크럼
 - [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
