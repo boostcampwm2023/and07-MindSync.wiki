@@ -14,3 +14,4 @@
 ### 프로젝트
 
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
+- [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
