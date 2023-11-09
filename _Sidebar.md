@@ -12,7 +12,7 @@
 - [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ---
 ### 프로젝트
-
+- [🗒기획서](https://yangyang-workspace.notion.site/7efada904a3d44328474a6fb30689db7?pvs=4)
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
 ---
