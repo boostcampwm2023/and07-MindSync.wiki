@@ -23,7 +23,7 @@
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
 ## 🔥멘토링
-- [🥚1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [🥚1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EB%A9%98%ED%86%A0%EB%A7%81)
 ## ✨팀 회고
 - [🟠week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 ## ☕️개인 회고
