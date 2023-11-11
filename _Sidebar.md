@@ -1,6 +1,6 @@
 ### [👀MindSync의 선택](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5BWhy%3F%5D--MindSync%EC%9D%98-%EC%84%A0%ED%83%9D)
 #### 아키텍처 선정이유
-## 👣 기술 블로그
+## 👣 Tech Document
 - [🟥김찬희](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EA%B9%80%EC%B0%AC%ED%9D%AC%5D-Tech-Sync!)
 - [🟦이용환](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9A%A9%ED%99%98%5D-Tech-Sync!)
 - [🟨양선아](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%96%91%EC%84%A0%EC%95%84%5D-Tech-Sync!)
