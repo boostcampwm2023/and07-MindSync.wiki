@@ -14,7 +14,7 @@
 - [📱AOS](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [⌨️Kotlin](https://github.com/boostcampwm2023/and07-MindSync/wiki/Kotlin-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [💻BE](https://github.com/boostcampwm2023/and07-MindSync/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
-## ⚙️프로젝트
+## ⚙️MindSync
 - [🗒기획서](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
