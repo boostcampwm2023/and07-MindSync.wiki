@@ -30,40 +30,35 @@ MVP는 View(UI)와 Model을 분리시켰다는점이 이전의 설계 패턴과�
 서비스를 관리하는데 용이하기 때문에 좋은 패턴이고, 그렇기에 많이 선호되는 디자인 패턴이라고 생각한다.
 
 ## 양선아 - MVC
+### MVC의 구성요소
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/f2556afa-4b96-48f0-b8db-8c1ca2ecf448)
 - Model, View, Controller
 - Model : 데이터, UI 상태, 비즈니스 로직 ex) User class
 - View : 입력이 들어왔을 때 동작을 알지 못하는 단순 UI를 나타내는 역할 ex) activity_my_page.xml.
 - Controller : 사용자의 이벤트에 따라 모델 객체 or 뷰를 변화시킴 ex) MyPageActivity, MyPageFragment
 
-![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/f2556afa-4b96-48f0-b8db-8c1ca2ecf448)
+### MVC의 장단점
+장점
+- 단순해서 이해하기 쉬움
 
-- 장점 : 단순해서 이해하기 쉬움
-- 단점 :
-    1. 안드로이드 특성 상 Controller는 Activity
-        
-        ⇒ Activity가 View를 표시하는 역할과 Controller 역할을 같이 수행해야함. 즉 Controller인데 View와 강한 종속성을 가짐.
-        
-        ⇒ 기능추가를 하든, 테스트를 할 때는 Activity에 코드가 있게 되면 안드로이드에 종속되기 때문에 용이한 테스트 / 기능 분리를 위해서는 결국 또 주요 기능은 클래스 등으로 분리해야 쓰기 편해짐
-        
-        ⇒ **어차피 역할 분리를 해야함 → 결국 다른 패턴**
-        
-    2. **View와 Model 사이의 의존성**
-        
-        Model에 UIState도 포함되기 때문에 View가 Model과 의존성을 가지고 있음.
-        
-        - 예를 들어 사용자가 좋아요를 눌렀는지 여부(isFavorite) 같은걸 Model에 저장함
-        
-        ⇒ View의 변경이 Model에 영향을 미치게 됨
-        
-        **⇒ 두개를 분리하는 중간 계층을 하나 두는게 두개를 분리하기 좋음 → 결국 다른 패턴**
-        
-- 결론 :
-    - MVVM 패턴을 사용해야 하는 이유 :
-        - MVVM 패턴은 Model, View, ViewModel로 이루어짐 :
-            - Model : MVC의 Model과 같음
-            - View : Activity, xml
-            - ViewModel: 뷰를 만드는데 필요한 로직을 가지고 있는 모델
-        - ⇒ Activity가 Controller여서  모델 객체 변경 / 뷰 변경 두가지 역할을 가지고 있었는데, 모델 객체 변경을 ViewModel이 맡게 되면서 Activity는 뷰 변경의 역할만 하면 되게 됐음!
+단점 
+- 안드로이드 특성 상 Controller는 Activity
+   ⇒ Activity가 View를 표시하는 역할과 Controller 역할을 같이 수행해야함. 즉 Controller인데 View와 강한 종속성을 가짐.
+   ⇒ 기능추가를 하든, 테스트를 할 때는 Activity에 코드가 있게 되면 안드로이드에 종속되기 때문에 용이한 테스트 / 기능 분리를 위해서는 결국 또 주요 기능은 클래스 등으로 분리해야 쓰기 편해짐
+   ⇒ **어차피 역할 분리를 해야함 → 결국 다른 패턴**
+- **View와 Model 사이의 의존성**
+   Model에 UIState도 포함되기 때문에 View가 Model과 의존성을 가지고 있음.
+      - 예를 들어 사용자가 좋아요를 눌렀는지 여부(isFavorite) 같은걸 Model에 저장함
+      ⇒ View의 변경이 Model에 영향을 미치게 됨
+      **⇒ 두개를 분리하는 중간 계층을 하나 두는게 두개를 분리하기 좋음 → 결국 다른 패턴**   
+
+### 결론 
+- MVVM 패턴을 사용해야 하는 이유 
+   - MVVM 패턴은 Model, View, ViewModel로 이루어짐
+      - Model : MVC의 Model과 같음
+      - View : Activity, xml
+      - ViewModel: 뷰를 만드는데 필요한 로직을 가지고 있는 모델
+- Activity가 Controller여서  모델 객체 변경 / 뷰 변경 두가지 역할을 가지고 있었는데, 모델 객체 변경을 ViewModel이 맡게 되면서 Activity는 뷰 변경의 역할만 하면 되게 됐음!
 ## 이상준 - MVI
 ![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/20cfdb54-6b97-4d0c-ab15-fb2c2be8bfc3)
 Model
