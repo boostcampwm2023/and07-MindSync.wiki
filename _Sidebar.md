@@ -1,8 +1,8 @@
 ### 👣 기술 블로그
-- [🟥김찬희](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [🟦이용환](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [🟨양선아](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [🟩이상준](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+- [🟥김찬희](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EA%B9%80%EC%B0%AC%ED%9D%AC%5D-Tech-Sync!)
+- [🟦이용환](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9A%A9%ED%99%98%5D-Tech-Sync!)
+- [🟨양선아](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%96%91%EC%84%A0%EC%95%84%5D-Tech-Sync!)
+- [🟩이상준](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%83%81%EC%A4%80%5D-Tech-Sync!)
 - [⬛️이재한](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9E%AC%ED%95%9C%5D-Tech-Sync!)
 ---
 ### 🏠Home
