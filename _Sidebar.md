@@ -6,11 +6,9 @@
 - [🟨양선아](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%96%91%EC%84%A0%EC%95%84%5D-Tech-Sync!)
 - [🟩이상준](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%83%81%EC%A4%80%5D-Tech-Sync!)
 - [⬛️이재한](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9E%AC%ED%95%9C%5D-Tech-Sync!)
----
 ## 🏠Home
 - [👨‍👨‍👧‍👦팀원소개](https://github.com/boostcampwm2023/and07-PraiseLee/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [⛳팀그라운드룰](https://github.com/boostcampwm2023/and07-PraiseLee/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
----
 ## ✏️Conventions
 - [🤝Git](https://github.com/boostcampwm2023/and07-MindSync/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📱AOS](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -19,17 +17,13 @@
 ---
 ## 💬데일리 스크럼
 - [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
----
 ## ⚙️프로젝트
 - [🗒기획서](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
----
 ## 🔥멘토링
 - [🥚1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
----
 ## ✨팀 회고
 - [🟠week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
----
 ## ☕️개인 회고
 - [✏️week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
