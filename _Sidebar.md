@@ -1,6 +1,5 @@
 ### [👀MindSync의 선택](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5BWhy%3F%5D--MindSync%EC%9D%98-%EC%84%A0%ED%83%9D)
 #### 아키텍처 선정이유
-
 ## 👣 기술 블로그
 - [🟥김찬희](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EA%B9%80%EC%B0%AC%ED%9D%AC%5D-Tech-Sync!)
 - [🟦이용환](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9A%A9%ED%99%98%5D-Tech-Sync!)
@@ -15,13 +14,12 @@
 - [📱AOS](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [⌨️Kotlin](https://github.com/boostcampwm2023/and07-MindSync/wiki/Kotlin-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [💻BE](https://github.com/boostcampwm2023/and07-MindSync/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
----
-## 💬데일리 스크럼
-- [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ## ⚙️프로젝트
 - [🗒기획서](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
+## 💬데일리 스크럼
+- [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ## 🔥멘토링
 - [🥚1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EB%A9%98%ED%86%A0%EB%A7%81)
 ## ✨팀 회고
