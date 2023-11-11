@@ -3,7 +3,7 @@
 - [🟦이용환](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [🟨양선아](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [🟩이상준](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [⬛️이재한](https://github.com/boostcampwm2023/and07-MindSync/wiki/MingSync%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+- [⬛️이재한](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9E%AC%ED%95%9C%5D-Tech-Sync!)
 ---
 ### 🏠Home
 - [👨‍👨‍👧‍👦팀원소개](https://github.com/boostcampwm2023/and07-PraiseLee/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
