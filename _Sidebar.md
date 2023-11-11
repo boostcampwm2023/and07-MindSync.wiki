@@ -27,4 +27,4 @@
 ## ✨팀 회고
 - [🟠week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 ## ☕️개인 회고
-- [✏️week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+- [✏️week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
