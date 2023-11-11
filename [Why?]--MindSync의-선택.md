@@ -1,7 +1,7 @@
 # 아키텍처 선정 이유
-```
-다음과 같은 이유로 MVVM을 선택했습니다!!
-```
+<details> 
+<summary>왜 MVVM을 선택했을까?</summary> 
+
 ## 이재한 - MVP
 설계 패턴이 중요한 이유는 장기적으로 강력하고, 테스트 및 유지 보수가 쉬운 앱을 만들기 위해서
 즉 유지 보수의 비용을 최대한 적게 사용하기 위해서이다.
@@ -23,7 +23,7 @@ viewModel과 View의 관계는 1:1 관계를 유지할 필요가 없다. 1:1, 1:
 - View : 입력이 들어왔을 때 동작을 알지 못하는 단순 UI를 나타내는 역할 ex) activity_my_page.xml.
 - Controller : 사용자의 이벤트에 따라 모델 객체 or 뷰를 변화시킴 ex) MyPageActivity, MyPageFragment
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/25f9c22c-f1cb-473c-b828-f8ab2a0cf80b/92796f01-9804-4bf8-afea-90053bfd7eb8/Untitled.png)
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/f2556afa-4b96-48f0-b8db-8c1ca2ecf448)
 
 - 장점 : 단순해서 이해하기 쉬움
 - 단점 :
@@ -54,7 +54,7 @@ viewModel과 View의 관계는 1:1 관계를 유지할 필요가 없다. 1:1, 1:
         - ⇒ Activity가 Controller여서  모델 객체 변경 / 뷰 변경 두가지 역할을 가지고 있었는데, 모델 객체 변경을 ViewModel이 맡게 되면서 Activity는 뷰 변경의 역할만 하면 되게 됐음!
 
 ## 이상준 - MVI
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/25f9c22c-f1cb-473c-b828-f8ab2a0cf80b/e3586111-b047-4e0e-959d-8e6373f4f2fa/Untitled.png)
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/20cfdb54-6b97-4d0c-ab15-fb2c2be8bfc3)
 
 Model
 
@@ -89,3 +89,5 @@ Intent
 
 - 작은 변경에도 Intent를 통해 해야함
 - 모델을 업데이트 하기 전에 매번 새로운 인스턴스를 생성해야 함 → 많은 객체가 생성하게 되면 가비지컬랙션이 빈번하게 발생 될 가능성이 있음
+
+</details>
