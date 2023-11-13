@@ -110,7 +110,7 @@
 </details>
 
 <details>
-<summary>Backend - 서버 배포</summary>
+<summary>Backend - 배포 및 CRDT</summary>
 <div markdown="1">
 
 1. 서버 배포
