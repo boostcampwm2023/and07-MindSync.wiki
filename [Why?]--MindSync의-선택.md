@@ -77,11 +77,10 @@ MVP는 View(UI)와 Model을 분리시켰다는점이 이전의 설계 패턴과�
       - ViewModel: 뷰를 만드는데 필요한 로직을 가지고 있는 모델
 - Activity가 Controller여서  모델 객체 변경 / 뷰 변경 두가지 역할을 가지고 있었는데, 모델 객체 변경을 ViewModel이 맡게 되면서 Activity는 뷰 변경의 역할만 하면 되게 됐음!
 ## 이상준 - MVI
-![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/20cfdb54-6b97-4d0c-ab15-fb2c2be8bfc3)
-Model
+![image](https://user-images.githubusercontent.com/39490416/282340398-fc18fb95-34da-4bcb-a373-3d79f8f098fb.png)  
 - 앱의 유일한 상태와 데이터를 갖고 있는 불변 객체
 View
-- Mode로 받은 데이터를 보여주는 화면
+- Model로 받은 데이터를 보여주는 화면
 Intent
 - 안드로이드의 Intent가 아니라 앱의 상태를 바꾸라는 요청을 의미
 - 따라서 모델은 Intent를 통해서만 업데이트가 가능하다
