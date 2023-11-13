@@ -1,6 +1,6 @@
 ## 2023-11-13
 
-### 공통 회의
+### 👨‍👩‍👧‍👧 공통 회의
 
 <details>
 <summary>주말에 한 일</summary>
@@ -60,7 +60,7 @@
 </div>
 </details>
 
-### 분야 별 회의
+### 👨‍💻 분야 별 회의
 
 <details>
 <summary>안드로이드 - 마인드 맵 만들기</summary>
