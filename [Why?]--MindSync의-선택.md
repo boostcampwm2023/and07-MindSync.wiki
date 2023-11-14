@@ -19,12 +19,19 @@
 <details> 
 <summary>왜 MVVM을 선택했을까?</summary> 
 <br>
+
 **아키텍처 결정 방식** : 각자 MVP, MVC, MVI, MVVM에 대해 조사해보고 비교해서 아키텍처 패턴을 결정하자
 
 # 결론
-- MVC : MVC 패턴을 사용하게 된다면 Activity가 View를 표시하는 역할과 Controller의 역할을 같이 하기 때문에 결국 코드를 잘 짜려고 하다보면 계층 분리를 더 하게 될 것 같다. 그래서 결국 MVVM과 유사한 형태로 작업하게 될 것 같다.
-- MVP : 
-- MVI : 학습에 많은 시간이 필요할 것 같다. 구현해야할 기능이 많으니 우선 익숙한 MVVM으로 구현하는 게 더 나을 것 같다.
+- MVC
+   - MVC 패턴을 사용하게 된다면 Activity가 View를 표시하는 역할과 Controller의 역할을 같이 하기 때문에 결국 코드를 잘 짜려고 하다보면 계층 분리를 더 하게 될 것 같다. 그래서 결국 MVVM과 유사한 형태로 작업하게 될 것 같다.
+
+- MVP
+   - Model과 View의 의존성은 분리했지만 View와 Presenter의 의존성이 생겨난 구조이다. MVVM과 비교를 해보면 Presenter와 ViewModel의 역할이 비슷하지만,
+MVVM 은 ViewModel을 재사용 가능하고, View와의 의존성이 낮다. MVVM이 MVP의 상위호환이지만, MVVM의 진입장벽이 높은것도 사실이다. 팀원들 모두 MVVM 패턴에 익숙해졌기 때문에 MVP를 선택할 이유는 없다고 생각한다.
+
+- MVI
+   - 학습에 많은 시간이 필요할 것 같다. 구현해야할 기능이 많으니 우선 익숙한 MVVM으로 구현하는 게 더 나을 것 같다.
 
 # 조사내용
 ## 이재한 - MVP
