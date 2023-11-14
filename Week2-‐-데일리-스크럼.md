@@ -133,6 +133,68 @@
 </div>
 </details>
 
+## 😀 2023-11-14
 
+### 👨‍👩‍👧‍👧 공통 회의
 
+<details>
+<summary>어제 한 일</summary>
+<div markdown="1">
 
+- Android
+  - 개발 환경 세팅
+    - 공통 개발용 라이브러리 추가 (Hilt, Navigation, Retrofit2)
+    - Databinding, ViewBinding 추가
+    - 깃허브 Action labels 자동
+    - Typography 추가
+    - Colors 추가
+- BE
+    - 노드 서버 배포
+    - git action에 관련된 자동화는 수요일에 수업 듣고 진행
+    - 도커 사용 고려
+
+</div>
+</details>
+
+<details>
+<summary>오늘 할 일</summary>
+<div markdown="1">
+
+- Android
+  - BaseActivity, BaseFragment
+  - 오늘부터 마인드맵 기능 개발 시작
+  - 대면으로 2시
+- BE
+  - DB 고려
+  - 직접 구현 해보기 전 소켓 및 CRDT 라이브러리 구조 파악
+
+</div>
+</details>
+
+<details>
+<summary>이슈 전달</summary>
+<div markdown="1">
+
+- BE
+  - 서버 하나 당 비용이 굉장히 비쌈
+  - DB를 여러 개 쓰는 것에 대한 부담이 있을 듯
+- Android
+  - GitHub Actions에서 ktlint가 Gradle 파일을 검사하는 문제
+  - 캔버스는 데이터가 Position, 색상, 두께, 도형 타입
+  - 마인드 맵 가지 개수 제한을 둬야 할 지, 데이터 형식은 어떻게 저장할지 토론해 봐야 할 듯
+
+</div>
+</details>
+
+### 👨‍💻 진행 중 이슈
+
+<details>
+<summary>CRDT</summary>
+<div markdown="1">
+
+1. CRDT 알고리즘을 Kotlin에서도 구현해야 하고, Javascript에서도 구현해야 함.
+    1. Javascript 코드를 사용하거나, 다 작성한 Javascript를 변환도 가능
+2. 마인드 맵 데이터가 어떤 식으로 오게 될 것인지, 서버 쪽에서 데이터를 가공해야 할 필요가 있을 것인가?
+
+</div>
+</details>
