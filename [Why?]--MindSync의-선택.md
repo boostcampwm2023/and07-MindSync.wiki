@@ -1,15 +1,16 @@
 # API 버전 선택
 <details>
 <summary>minSdk를 26으로 선택한 이유</summary>
-1. 2023년 11월 기준, 한국에서 26 버전(오레오 8.0) 미만의 사용자는 1프로가 되지 않는다.<br>
-    <img width="300" alt="스크린샷 2023-11-15 오후 12 14 37" src="https://github.com/boostcampwm2023/and07-MindSync/assets/75965560/575aa2ee-0451-4646-ab8e-3665675f45b4">  <br>
-    - [출처](https://gs.statcounter.com/android-version-market-share/mobile/south-korea/#monthly-202311-202311-bar)<br>
-2. 음성통화 기능을 지원하게 되면 PIP 모드를 사용할 수 있을 것 같다.  <br>
-    - PIP 모드는 API 26버전부터 지원  <br>
-        - [출처-안드로이드 공식문서](https://developer.android.com/about/versions/oreo/android-8.0?hl=ko#opip)  <br>
-3. API 26 버전 이상을 사용한다면, TextView 크기에 따라 텍스트가 자동 조절 되는 기능을 이용할 수 있다  <br>
-    - 마인드맵 크기에 따라 텍스트 크기가 조절되도록 하는 기능도 같이 개발할 수 있다.
-        - [출처-안드로이드 공식문서](https://developer.android.com/about/versions/oreo/android-8.0?hl=ko#atv)
+
+#### 1. 2023년 11월 기준, 한국에서 26 버전(오레오 8.0) 미만의 사용자는 1프로가 되지 않는다.
+<img width="300" alt="스크린샷 2023-11-15 오후 12 14 37" src="https://github.com/boostcampwm2023/and07-MindSync/assets/75965560/575aa2ee-0451-4646-ab8e-3665675f45b4">  <br>   
+   - [출처](https://gs.statcounter.com/android-version-market-share/mobile/south-korea/#monthly-202311-202311-bar)<br>
+#### 2. 음성통화 기능을 지원하게 되면 PIP 모드를 사용할 수 있을 것 같다.
+- PIP 모드는 API 26버전부터 지원
+   - [출처-안드로이드 공식문서](https://developer.android.com/about/versions/oreo/android-8.0?hl=ko#opip)  <br>
+#### 3.API 26 버전 이상을 사용한다면, TextView 크기에 따라 텍스트가 자동 조절 되는 기능을 이용할 수 있다.
+- 마인드맵 크기에 따라 텍스트 크기가 조절되도록 하는 기능도 같이 개발할 수 있다.
+   - [출처-안드로이드 공식문서](https://developer.android.com/about/versions/oreo/android-8.0?hl=ko#atv)
 </details>
  
 # 모듈화
