@@ -1,10 +1,10 @@
 ## 👣 Tech Document
+- [👀MindSync의 선택](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5BWhy%3F%5D--MindSync%EC%9D%98-%EC%84%A0%ED%83%9D)
 - [🟥김찬희](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EA%B9%80%EC%B0%AC%ED%9D%AC%5D-Tech-Sync!)
 - [🟦이용환](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9A%A9%ED%99%98%5D-Tech-Sync!)
 - [🟨양선아](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%96%91%EC%84%A0%EC%95%84%5D-Tech-Sync!)
 - [🟩이상준](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%83%81%EC%A4%80%5D-Tech-Sync!)
 - [⬛️이재한](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5B%EC%9D%B4%EC%9E%AC%ED%95%9C%5D-Tech-Sync!)
-## [👀MindSync의 선택](https://github.com/boostcampwm2023/and07-MindSync/wiki/%5BWhy%3F%5D--MindSync%EC%9D%98-%EC%84%A0%ED%83%9D)
 ## 🏠Home
 - [👨‍👨‍👧‍👦팀원소개](https://github.com/boostcampwm2023/and07-PraiseLee/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [⛳팀그라운드룰](https://github.com/boostcampwm2023/and07-PraiseLee/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
