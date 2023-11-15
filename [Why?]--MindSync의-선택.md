@@ -2,7 +2,7 @@
 <details>
 <summary>minSdk를 26으로 선택한 이유</summary>
 1. 2023년 11월 기준, 한국에서 26 버전(오레오 8.0) 미만의 사용자는 1프로가 되지 않는다.<br>
-  <img width="300" alt="스크린샷 2023-11-15 오후 12 14 37" src="https://github.com/boostcampwm2023/and07-MindSync/assets/75965560/575aa2ee-0451-4646-ab8e-3665675f45b4">  <br>
+    <img width="300" alt="스크린샷 2023-11-15 오후 12 14 37" src="https://github.com/boostcampwm2023/and07-MindSync/assets/75965560/575aa2ee-0451-4646-ab8e-3665675f45b4">  <br>
     - [출처](https://gs.statcounter.com/android-version-market-share/mobile/south-korea/#monthly-202311-202311-bar)<br>
 2. 음성통화 기능을 지원하게 되면 PIP 모드를 사용할 수 있을 것 같다.  <br>
     - PIP 모드는 API 26버전부터 지원  <br>
