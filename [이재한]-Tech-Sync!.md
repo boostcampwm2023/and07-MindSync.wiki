@@ -1,1 +1,6 @@
-기술 공부 정리
+### custom View 부수기
+<details> 
+<summary> 뷰의 생명주기</summary>
+
+
+</details>
