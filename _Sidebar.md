@@ -20,12 +20,16 @@
 ## 💬데일리 스크럼
 - [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [🌿2주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week2-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [☘️3주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week3-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ## 🔥멘토링
 - [🥚1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [🐣2주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week2-%E2%80%90-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [🐥3주차]()
 ## ✨팀 회고
 - [🟠week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [🟡week2](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week2-%E2%80%90-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+- [🟢week3]()
 ## ☕️개인 회고
 - [✏️week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 - [🖌️week2](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week2-%E2%80%90-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+- [✒️week3]()
