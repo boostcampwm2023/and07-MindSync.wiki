@@ -38,7 +38,7 @@
 <summary> MindSync의 CI 구축</summary>
 
 ```text
-Github action을 사용해서 CI/CD를 구축하기 전에 나는 CI/CD 라는 개념을 들어본적이 없어서 정리하고자 한다.
+Github action을 사용해서 CI/CD를 구축하기 전에 나는 CI/CD 라는 개념을 들어본적이 없어서 정리하고자 합니다.
 ```
 
 ### CI(Continous Integration)
