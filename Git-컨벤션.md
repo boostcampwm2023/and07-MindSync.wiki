@@ -10,7 +10,7 @@
         - comment : 필요한 주석 추가 및 변경
         - chore: 패키지 관리 등
         - test: 테스트 코드 작성
-        - refact: 리팩토링
+        - refactor: 리팩토링
         - rename: 파일 혹은 폴더명을 수정, 이동
         - remove: 파일 삭제
         - !hotfix: 급하게 치명적인 버그를 고쳐야 하는 경우
