@@ -130,4 +130,104 @@
 
 ## 2023-11-22
 
+<details>
+<summary>어제 한 일</summary>
+<div markdown="1">
+
+- AOS
+    - 서로 코드 합치기
+    - 노드가 화면 크기
+    - 커스텀 사이드바 보여주기
+- BE
+    - WebSocket 설정
+    - Tree구조 구성중에 안되는 부분이 있어 해결중
+    - 요청을 한꺼번에 보냈을 때 어떻게 처리해야할 지 테스트 (type orm , prisma .. )
+        - 트랜잭션은 성능이 정말 안좋았음
+
+</div>
+</details>
+
+<details>
+<summary>오늘 할 일</summary>
+<div markdown="1">
+
+- AOS
+    - 이미지 로더 라이브러리 결정
+    - 사이드바 완성
+    - 화면 비율에 맞게 노드 그리기
+- BE
+    - type orm, prisma 중 어떤걸 쓸지 회의후 결정 예정
+    - Tree 구조 구성
+
+</div>
+</details>
+
+<details>
+<summary>AOS 이미지 로더 라이브러리 결정</summary>
+<div markdown="1">
+
+- 각자 하나씩 랜덤으로 맡아 조사하고, 공유한 뒤 결정해보자!  
+
+- 이재한 : Picaso / 양선아 : Glide / 이상준 : Coil  
+
+
+<details>
+<summary>Picaso</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>Glide</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+<details>
+<summary>Coil</summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
+</div>
+</details>
+
 ## 2023-11-23
+
+<details>
+<summary>어제 한 일</summary>
+<div markdown="1">
+
+- AOS
+    - 개선
+    - 줌 속도를 느리게
+    - 이미지 라이브러리 선정
+    - 노드가 화면 밖으로 벗어나지 않도록 수정
+- BE
+    - CRDT 구현
+        - Tree, CRDT Tree
+    - 서버가 꺼졌을 때 데이터가 날라가는 걸 방지하기 위해 작업목록에 파일 등록하는 처리
+        - 10분에 한번씩 작업목록이 들어오면 파일을 찾아서 등록
+    - uuid 사용하도록 수정
+
+</div>
+</details>
+
+<details>
+<summary>오늘 할 일</summary>
+<div markdown="1">
+
+- AOS
+    - 버그 수정
+    - 추가/삭제 애니메이션
+- BE
+    - CRDT 완성
+    - 서버 완성이 목표!
+
+</div>
+</details>
+
