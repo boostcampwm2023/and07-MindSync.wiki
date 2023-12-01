@@ -17,6 +17,11 @@
 - [🗒기획서](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
+## 📢발표자료
+- [1주차 발표자료](https://yangyang-workspace.notion.site/1-09c75e5edd70419dad74d624c3225cf2?pvs=4)
+- [2주차 발표자료](https://yangyang-workspace.notion.site/2-d53dc760e93748b8ad8133dc8723941b?pvs=4)
+- [3주차 발표자료](https://yangyang-workspace.notion.site/3-d51b6f296ed84b04a9f12299eaba787c?pvs=4)
+- [4주차 발표자료](https://yangyang-workspace.notion.site/4-e2ed51f62be04ad1944fc082b184d3c8?pvs=4)
 ## 💬데일리 스크럼
 - [🌱1주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [🌿2주차](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week2-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
