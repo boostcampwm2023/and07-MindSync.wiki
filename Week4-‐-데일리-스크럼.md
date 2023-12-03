@@ -102,3 +102,71 @@
 
 </div>
 </details>
+
+## 2023-11-29
+
+<details>
+<summary>어제 한 일</summary>
+<div markdown="1">
+
+- AOS
+    - [socket.io](http://socket.io/) 통신
+- BE
+    - MongoDB랑 연결하기
+        - MySQL Workbench랑 UI가 다름
+    - 로그인
+        - JWT Access Token 발급
+        - 인증
+        - 더미 데이터로 실행함
+
+</div>
+</details>
+
+<details>
+<summary>오늘 할 일</summary>
+<div markdown="1">
+
+- AOS
+    - [socket.io](http://socket.io/) 통신에 CRDT 적용해보기
+- BE
+    - MongoDB 데이터 가져오는 방식 변경
+    - 캐시서버 배포
+    - passport 적용
+    - OAuth 적용
+
+</div>
+</details>
+
+## 2023-11-29
+
+<details>
+<summary>어제 한 일</summary>
+<div markdown="1">
+
+- AOS
+    - [socket.io](http://socket.io/) 실시간 통신 성공
+    - 노드 이동
+        - 이동 후 정렬이 안 되었음
+- BE
+    - 로그인 인증
+        - 아직 구현 전부 안 됨
+    - 캐시 서버 swagger 적용
+
+</div>
+</details>
+
+<details>
+<summary>오늘 할 일</summary>
+<div markdown="1">
+
+- AOS
+    - 노드 이동 후 정렬 해결하기
+    - 자동 배포 해결??
+- BE
+    - 로그인 어제 하던 거 계속하기
+    - refresh token redis 써서 저장
+    - 캐시 서버 배포, 자동 배포도??
+- 멘토링 할 거 티타임 시간에 모여서 적기
+
+</div>
+</details>
