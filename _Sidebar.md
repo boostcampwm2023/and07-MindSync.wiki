@@ -17,6 +17,7 @@
 - [🗒기획서](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📋백로그](https://github.com/orgs/boostcampwm2023/projects/41/views/2)
 - [🎨피그마](https://www.figma.com/file/Wb1U49Xd2W9xKHaPEltIRB/MindSync?type=design&node-id=0%3A1&mode=design&t=oTh733lEXkezVvHY-1)
+- [🖇️API](http://223.130.162.235:3000/api-docs#/)
 ## 📢발표자료
 - [1️⃣주차 발표자료](https://yangyang-workspace.notion.site/1-09c75e5edd70419dad74d624c3225cf2?pvs=4)
 - [2️⃣주차 발표자료](https://yangyang-workspace.notion.site/2-d53dc760e93748b8ad8133dc8723941b?pvs=4)
