@@ -117,3 +117,6 @@ height를 구하는 방법은 두가지가 있다.
 
 ## CD 구축
 [MindSync CD](https://jja2han.tistory.com/409)
+
+## Navigation Component를 사용하고 느낀점
+[Navigation Component](https://jja2han.tistory.com/410)
