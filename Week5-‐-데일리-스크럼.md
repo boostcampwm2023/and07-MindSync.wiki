@@ -81,9 +81,42 @@
 
 </details>
 
-
 ## 2023-12-05
 
+### 오늘 할 일
+
+<details>
+<summary>Be</summary>
+
+- BE
+    - 마인드맵 데이터 직렬화, 역직렬화
+    - 방 들어오면 클라이언트로 트리 데이터 보내주기
+- 만료기한 무제한인 액세스 토큰 있으면 좋겠다
+
+</details>
+
+<details>
+
+<summary>AOS</summary>
+
+- AOS
+    - 스페이스 생성,삭제,편집,초대 API 적용
+    - 프로필 생성,삭제,편집 API 적용
+    - 로그인 과정에서 Access Token, Refresh Token 받아서 저장하기
+    - 모든 헤더에 Access Token 달아서 보내지도록 하기
+    - 401 응답이 오면 Refresh Token 으로 Access Token 재요청하도록 하기
+
+</details>
+
+<details>
+<summary>공통회의</summary>
+
+- 마인드맵 관련 API에서 반환타입은 CrdtTree vs CrdtTree의 Tree
+    - 백엔드에서 CrdtTree의 Tree가 아닌 다른 Json 형식으로 보내서 클라이언트에서 바꿔주면 좋을것 같다.
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/421d2432-aeef-43b2-b12c-c913559ee2a9)
+
+
+</details>
 
 ## 2023-12-06
 
