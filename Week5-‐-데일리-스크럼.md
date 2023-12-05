@@ -83,8 +83,6 @@
 
 ## 2023-12-05
 
-### 오늘 할 일
-
 <details>
 <summary>Be</summary>
 
