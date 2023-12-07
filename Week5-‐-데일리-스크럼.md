@@ -174,5 +174,43 @@
 
 ## 2023-12-07
 
+<details>
+<summary>어제 한 일</summary>
+
+### BE
+- Mindmap 사용자 입장 시 tree 데이터 반환
+- Operation 들어오면 서버 tree에 적용
+- 로그아웃 상태 코드 보내기 [204]
+- 스페이스 초대 코드 만료 6시간, 초대 코드 만료 후 들어갈 경우 만료라고 메시지 전달
+- 프로필 → 멀티 프로필 (모든 코드에 적용)
+- 프로필 사용하는 API 전체적으로 수정
+- 스페이스 참가, 나가기 구현, 목록 확인은 테스트를 해봐야 함.
+
+### AOS
+- 백엔드에서 받은 CrdtTree 직렬화할 CrdtTree Class 생성
+- ImagePicker 및 저장공간 권한 클래스 분리
+- 스페이스 초대 코드 발급 및 스페이스 정보 추출 API 적용
+- 프로필 수정 및 정보 추출 API 적용
+- Space 패키지 분리
+- 초대 코드 복사 기능
+- Token 얻어오기 response data class 수정
+- 로그아웃 이벤트 테스트 → 안돼서
+
+</details>
+<details>
+<summary>오늘 할 일</summary>
+
+### BE
+
+- 보드 관련 API 수정
+- API 개선
+- 시간 지난 데이터들 비우기 및 개선
+
+### AOS
+
+- 스페이스 참가, 나가기 API 적용
+- 보드 추가 삭제 목록 API 적용
+- 마인드맵 init Tree 구현
+</details>
 
 ## 2023-12-08
