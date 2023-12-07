@@ -117,6 +117,60 @@
 </details>
 
 ## 2023-12-06
+<details>
+<summary>어제 한 일</summary>
+
+- BE
+    - 리프레시 토큰 생성
+    - crdt 트리 직렬화, 역직렬화, 리팩토링
+- AOS
+    - Refresh Token / Access Token 저장
+    - 로그인, 토큰 재요청을 제외한 모은 요청 헤더에 Bearer $accessToken 넣어줌
+    - 401 에러를 받았을 때 처리
+        - message에 refresh token이 만료되었다고 적혀있거나 / refersh token이 null 이라면 ⇒ 로그인 페이지로 이동
+        - 그게 아니면 refresh token을 다시 받아오는 요청
+    - 요청을 보낼 때 / 받을때 헤더를 로그에 찍어주는 logger 추가 (잘들어가는지 확인용)        
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/366ecf22-1e0c-4df7-a9f3-a660f8650967)
+        
+    - 프로필 이미지, 닉네임 저장
+    - 프로필 이미지 불러오기
+        
+   ![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/6a39d8e9-0163-4075-b445-6d88c717dcc5)
+        
+    - 스페이스를 생성하면 서버에 추가하고 서버로부터 uuid를 받아서 스페이스 생성
+   
+    ![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/98974411-0de1-4e05-9d97-4ca1d9bbd8a9)
+    
+    ![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/9e399413-7a68-421d-bb37-053104164074)
+    
+    - 스페이스를 검색하면 서버에 있는 스페이스를 받아와서 정보를 추출
+
+</details>
+
+<details>
+<summary>오늘 할 일</summary>
+
+- AOS
+    - 스페이스 관련 API를 profile_uuid를 담아서 보내도록 수정
+    - 스페이스 관련 API 모두 완료가 목표(삭제,수정)
+    - 그 뒤에 보드 API 관련 작업
+    - 프로필 관련 API 모두 완료
+- BE
+    - 마인드맵 [[socket.io](http://socket.io/)](http://socket.io) 이벤트 만들기
+    - 마인드맵 데이터 저장하기
+
+</details>
+
+<details>
+<summary>공통 회의</summary>
+
+- GetSpace → 404일때 decoding이 되지 않는 문제가 발생
+    - Status Code랑 Body에 스페이스 객체를 보내는 방향으로 수정
+- 멀티 프로필 vs 단일 프로필
+    - 단일프로필로 가는걸로.
+- 로그인할때 profile_uuid를 받게끔 요청
+
+</details>
 
 ## 2023-12-07
 
