@@ -8,3 +8,6 @@
 
 ## Navigation Component를 사용하고 느낀점
 [Navigation Component](https://jja2han.tistory.com/410)
+
+## RecyclerView checkBox 상태 유지
+[RecyclerView CheckBox](https://jja2han.tistory.com/412)
