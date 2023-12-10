@@ -11,3 +11,6 @@
 
 ## RecyclerView checkBox 상태 유지
 [RecyclerView CheckBox](https://jja2han.tistory.com/412)
+
+## RecyclerView ListAdapter
+[ListAdapter](https://jja2han.tistory.com/413)
