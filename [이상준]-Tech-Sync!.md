@@ -1,4 +1,14 @@
-## Socket.IO
-- [Socket.IO](https://tin-dew-21a.notion.site/Socket-IO-18dc15d237c54b54aadb6a3df52b1dc6?pvs=4)
+## CustomView
+- [CustomView](https://yangyang-workspace.notion.site/CustomView-9d4a86f6cd2046f4806d42655d220340?pvs=4)
 
-## 
+## Socket.IO
+- [Socket.IO](https://yangyang-workspace.notion.site/Socket-IO-bd7ceaba859a4449bfe73bbeaa2f6798?pvs=4)
+
+## 부모 뷰와 자식 뷰 터치 이벤트 관리
+- [부모 뷰와 자식 뷰 터치 이벤트 관리](https://yangyang-workspace.notion.site/56448f36097049e4acef2897fecac41a?pvs=4)
+
+## 마인드맵 간선 그리기
+- [마인드맵 간선 그리기](https://yangyang-workspace.notion.site/5adf5fa59e464e7ba316ad5dc4b0db51?pvs=4)
+
+## 화면에 노드가 잘리는 현상
+- [화면에 노드가 잘리는 현상](https://yangyang-workspace.notion.site/947792eae0014041aa1d7d92869a1d71?pvs=4)
