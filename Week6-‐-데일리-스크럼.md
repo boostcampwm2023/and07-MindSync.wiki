@@ -115,3 +115,14 @@
 - README.d 작성
 </details>
 
+## 2023-12-13
+
+<details>
+<summary>데일리 스크럼</summary>
+</details>
+
+## 2023-12-14
+
+<details>
+<summary>데일리 스크럼</summary>
+</details>
