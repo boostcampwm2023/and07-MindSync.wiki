@@ -9,3 +9,26 @@
 - 에러에 대한 안내를 토스트와 스낵바를 사용하고 있는데 통일하는것이 나을것 같다는 생각이 든다.
 - 원래 휴대폰을 다크모드를 사용하고 있어서 우리 앱을 실행하면 다크모드를 지원하지않아서 계속 라이트모드로 바꿔가면서 실행하고 있는데 다크 모드도 지원하면 좋을것 같다.
 
+
+### [12월 13일]
+1. 스페이스 제목 크기 제한하기
+
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/dfe6315a-4844-474b-a2d9-f2f8af5a88f2)
+
+2. 프로필 목록 동그라미
+
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/51a92867-d3ff-4fc7-b7d7-0f515f256fa4)
+
+3. 보드 여러개 있을 때 연산 잘못 되는 점
+
+4. 마인드맵 노드 edit 시 기존 내용 보이게
+
+https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/aca1612a-8931-4345-a7d5-569727a766af
+
+5. 스페이스를 바꾸면 백스텍이 무한으로 쌓임
+6. 같은 이름의 보드가 추가되게
+
+7. node1->node2->node3 에서, node3을 node2와 
+순서를 바꾸고 싶을때, 방법이 없는 거 같다.
+
+https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/a8d162a9-c924-41bd-bd26-7f170cccb3ad
