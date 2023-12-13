@@ -13,7 +13,8 @@
 ### [12월 13일]
 1. 스페이스 제목 크기 제한하기
 
-![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/dfe6315a-4844-474b-a2d9-f2f8af5a88f2)
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/dfe6315a-4844-474b-a2d9-f2f8af5a88f2)|
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/9cf46ec3-973b-4c8f-aa7c-6145bd9b4bd1)
 
 2. 프로필 목록 동그라미
 
