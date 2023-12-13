@@ -33,3 +33,6 @@ https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/aca1612a-8931-
 순서를 바꾸고 싶을때, 방법이 없는 거 같다.
 
 https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/a8d162a9-c924-41bd-bd26-7f170cccb3ad
+
+8. 루트 노드 텍스트 대응
+![image](https://github.com/boostcampwm2023/and07-MindSync/assets/99114456/717db924-b6c6-4663-b7eb-f2ecf6d4ba66)
