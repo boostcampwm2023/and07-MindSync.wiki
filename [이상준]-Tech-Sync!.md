@@ -12,3 +12,6 @@
 
 ## 화면에 노드가 잘리는 현상
 - [화면에 노드가 잘리는 현상](https://yangyang-workspace.notion.site/947792eae0014041aa1d7d92869a1d71?pvs=4)
+
+## Jetpack Compose 마이그레이션
+- [Jetpack Compose 마이그레이션(https://www.notion.so/yangyang-workspace/Jetpack-Compose-fdec905532f94813836d158e10e43a95?pvs=4)
