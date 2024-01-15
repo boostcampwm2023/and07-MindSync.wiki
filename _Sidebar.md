@@ -9,8 +9,8 @@
 ## 🏠Home
 - [👨‍👨‍👧‍👦팀원소개](https://github.com/boostcampwm2023/and07-PraiseLee/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [⛳팀그라운드룰](https://github.com/boostcampwm2023/and07-PraiseLee/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-## 🛠 부스트캠프 이후의 도전
-- [Week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98(%EA%B0%9C%EC%84%A0-%EC%82%AC%ED%95%AD-%EA%B2%B0%EC%A0%95))
+## 🛠부스트캠프 이후의 도전
+- [🚶‍♂️Week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98(%EA%B0%9C%EC%84%A0-%EC%82%AC%ED%95%AD-%EA%B2%B0%EC%A0%95))
 ## ✏️Conventions
 - [🤝Git](https://github.com/boostcampwm2023/and07-MindSync/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📱AOS](https://github.com/boostcampwm2023/and07-MindSync/wiki/AOS-%EC%BB%A8%EB%B2%A4%EC%85%98)
