@@ -15,6 +15,10 @@
 - [🚶‍♂️Week1](https://github.com/boostcampwm2023/and07-MindSync/wiki/Week1-%E2%80%90-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98(%EA%B0%9C%EC%84%A0-%EC%82%AC%ED%95%AD-%EA%B2%B0%EC%A0%95))
 - [🚶🏻‍♂️Week2](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EB%B6%80%EC%BA%A0-%EC%9D%B4%ED%9B%84-Week2-%E2%80%90-%EC%9E%91%EC%97%85)
 - [🚶🏻‍♂️Week3](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EB%B6%80%EC%BA%A0-%EC%9D%B4%ED%9B%84-Week3-%E2%80%90-%EC%9E%91%EC%97%85)
+- [🚶🏻‍♂️Week4](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EB%B6%80%EC%BA%A0-%EC%9D%B4%ED%9B%84-Week4-%E2%80%90-%EC%9E%91%EC%97%85)
+- [🚶🏻‍♂️Week5](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EB%B6%80%EC%BA%A0-%EC%9D%B4%ED%9B%84-Week5-%E2%80%90-%EC%9E%91%EC%97%85)
+- [🚶🏻‍♂️Week6](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EB%B6%80%EC%BA%A0-%EC%9D%B4%ED%9B%84-Week6-%E2%80%90-%EC%9E%91%EC%97%85)
+- [🚶🏻‍♂️Week7](https://github.com/boostcampwm2023/and07-MindSync/wiki/%EB%B6%80%EC%BA%A0-%EC%9D%B4%ED%9B%84-Week7-%E2%80%90-%EC%9E%91%EC%97%85)
 
 ## ✏️Conventions
 - [🤝Git](https://github.com/boostcampwm2023/and07-MindSync/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
