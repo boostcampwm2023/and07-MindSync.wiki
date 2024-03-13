@@ -6,6 +6,17 @@
 | 면접에서 자신있게<br>내세울 수 있는<br>기술적 도전해보기! | 딥다이브 해보기 | '왜'라는 질문을<br>시작점으로 삼아<br>해당 기술을 깊이<br>이해하고 설명할 수 있는<br>능력 갖추기 | 대용량 트래픽 처리를<br>위한 기술적인<br>도전 해보기 | 협업을 하는 방법과<br>적용한 기술, 프로젝트<br>구조를 이해하고<br>남들에게 전달할 수 있는<br>경험해보기! |
 | 게임 | 유튜브, 보드게임 | 넷플릭스, 유튜브 | 넷플릭스, <br>롤 경기 관전 | 운동, 요리,<br>노래감상, 블로그 |
 
+### 김찬희
+- [순환 처리](https://www.notion.so/yangyang-workspace/16e9538bffaf47e0b1f08ff8a2859c17?pvs=4)
+- [작업기반 CRDT](https://www.notion.so/yangyang-workspace/CRDT-093a7ce7785543cc8c69ac84c138a955?pvs=4)
+- [카카오 OAuth](https://www.notion.so/yangyang-workspace/OAuth-ceee7681f4124d34aafd714728b8aaeb?pvs=4)
+
+### 이용환
+- [Refresh Token 적용하기](https://www.notion.so/yangyang-workspace/Refresh-Token-66f30a6645cb472582817f695d759e28?pvs=4)
+- [Cache 적용하기](https://www.notion.so/yangyang-workspace/Cache-c3a6b494d39c45ce93c2ee9dd95cf6e6?pvs=4)
+- [Bulk Insert 및 Update](https://www.notion.so/yangyang-workspace/Bulk-Insert-Update-ec109de908e54b4f833ffaf24e206d8c?pvs=4)
+- [추상 클래스](https://www.notion.so/yangyang-workspace/228c00d520ed42e7a2706297fc7c1c09?pvs=4)
+
 ### 양선아
 - [안드로이드에 Access Token과 Refresh Token 적용하기 ( DataStore Preference, Interceptor, Authenticator)](https://yangyang-workspace.notion.site/Access-Token-Refresh-Token-DataStore-Preference-Interceptor-Authenticator-9934da08678f4b13a5396f47038e1f7f?pvs=4)
 
