@@ -15,3 +15,6 @@
 
 ## Jetpack Compose 마이그레이션
 - [Jetpack Compose 마이그레이션](https://www.notion.so/yangyang-workspace/Jetpack-Compose-fdec905532f94813836d158e10e43a95?pvs=4)
+
+## Google Play Store CD 구축
+- [Google Play Store CD 구축](https://www.notion.so/yangyang-workspace/Google-Play-Store-CD-9bd55780c0f64f7997534b98f1986b2a?pvs=4)
