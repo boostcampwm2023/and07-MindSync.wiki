@@ -18,3 +18,6 @@
 
 ## Google Play Store CD 구축
 - [Google Play Store CD 구축](https://www.notion.so/yangyang-workspace/Google-Play-Store-CD-9bd55780c0f64f7997534b98f1986b2a?pvs=4)
+
+## 이동 중 긴 자식 노드가 존재할 때 발생하는 문제 해결
+- [이동 중 긴 자식 노드가 존재할 때 발생하는 문제 해결](https://www.notion.so/yangyang-workspace/cd711263900d4929bd3fd925f0f5941d?pvs=4)
