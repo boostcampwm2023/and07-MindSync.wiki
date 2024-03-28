@@ -28,6 +28,7 @@
 - [화면에 노드가 잘리는 현상](https://yangyang-workspace.notion.site/947792eae0014041aa1d7d92869a1d71?pvs=4)
 - [Jetpack Compose 마이그레이션](https://www.notion.so/yangyang-workspace/Jetpack-Compose-fdec905532f94813836d158e10e43a95?pvs=4)
 - [Google Play Store CD 구축](https://www.notion.so/yangyang-workspace/Google-Play-Store-CD-9bd55780c0f64f7997534b98f1986b2a?pvs=4)
+- [이동 중 긴 자식 노드가 존재할 때 발생하는 문제 해결](https://www.notion.so/yangyang-workspace/cd711263900d4929bd3fd925f0f5941d?pvs=4)
 
 ### 이재한
 - [DrawText](https://jja2han.tistory.com/411)
